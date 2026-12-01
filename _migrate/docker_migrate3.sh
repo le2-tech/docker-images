@@ -4,13 +4,14 @@ set -euo pipefail
 : "${TARGET_NS:?请先 export TARGET_NS=目标仓库命名空间，例如 registry.cn-chengdu.aliyuncs.com/le2-tech}"
 
 IMAGES=(
-  "alpine:latest"
-  "node:alpine"
-  "debian:latest"
-  "neilpang/acme.sh:latest"
-  "nginx:latest"
-  "golang:latest"
-  "timescale/timescaledb:latest-pg18"
+  # "alpine:latest"
+  # "node:alpine"
+  # "debian:latest"
+  # "neilpang/acme.sh:latest"
+  # "nginx:latest"
+  # "golang:latest"
+  # "timescale/timescaledb:latest-pg18"
+  "openwebui/open-webui:latest-slim"
 )
 
 PLATFORMS=(
