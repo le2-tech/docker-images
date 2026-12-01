@@ -11,7 +11,9 @@ IMAGES=(
   # "nginx:latest"
   # "golang:latest"
   # "timescale/timescaledb:latest-pg18"
-  "openwebui/open-webui:latest-slim"
+  # "openwebui/open-webui:latest-slim"
+  "python:slim"
+  "astral/uv:latest"
 )
 
 PLATFORMS=(
